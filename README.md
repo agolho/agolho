@@ -1,7 +1,6 @@
 # Hi, I'm Yusuf 👋
 
-**Senior Unity / C# game developer.** 4+ years in the industry and 40+ shipped titles on Android, iOS and WebGL, from hyper-casual and idle mobile games to video slots.
-Open to **Unity developer** and **C# software developer** roles.
+Game and software developer working with Unity (C#), WebGL, and compliance/audit systems for video slots. Experienced in rapid prototyping, live-ops, and AI-first engineering workflows. Open to Unity and C# roles.
 
 [Portfolio](https://agolho.github.io) · [LinkedIn](https://www.linkedin.com/in/yusufbektas/) · [Email](mailto:agolho@gmail.com)
 
