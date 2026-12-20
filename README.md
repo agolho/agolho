@@ -6,6 +6,13 @@ Right now I own game recall and audit at Dreidel Interactive: the system that re
 
 [Portfolio](https://agolho.github.io) · [Play Recall Lab](https://agolho.github.io/#recall-lab) · [Showreel](https://agolho.github.io/showreel) · [LinkedIn](https://www.linkedin.com/in/yusufbektas/) · [Email](mailto:agolho@gmail.com)
 
+<table>
+<tr>
+<td align="center"><a href="https://agolho.github.io/#recall-lab"><img src="assets/recall-lab.gif" height="300" alt="Recall Lab: a live round, its exact replay, Verify passing, then a tampered record failing"></a><br><sub><b>Recall Lab</b>: play, replay, verify, tamper · <a href="https://agolho.github.io/#recall-lab">play it</a> · <a href="https://github.com/agolho/recall-lab">code</a></sub></td>
+<td align="center"><a href="https://agolho.github.io/showreel"><img src="assets/showreel.gif" height="300" alt="Showreel: six mobile games from 2022 to 2024 in live gameplay"></a><br><sub><b>Showreel 2022–2024</b> · <a href="https://agolho.github.io/showreel">play it</a> · <a href="https://github.com/agolho/hypercasual-showreel">code</a></sub></td>
+</tr>
+</table>
+
 ---
 
 ### Highlights
@@ -20,6 +27,7 @@ Right now I own game recall and audit at Dreidel Interactive: the system that re
 | Project | What it shows |
 | --- | --- |
 | [Recall Lab](https://github.com/agolho/recall-lab) | Original Unity slot with an event-exact recall layer: seeded engine, hash-chained ledger, Verify / Tamper demo, 11 tests. [Play it](https://agolho.github.io/#recall-lab) |
+| [Hyper-casual showreel](https://github.com/agolho/hypercasual-showreel) | Six mobile games ported into one Unity 6 project with additive scene loading and attract-mode bots, cut into a one-minute reel and playable in the browser |
 | [Portfolio site](https://github.com/agolho/agolho.github.io) | Next.js site hosting Unity WebGL builds: the Recall Lab demo and a multi-game showreel split under GitHub's file limits |
 | [Word Tiles](https://github.com/agolho/word-tiles-unity) | Unity word puzzle with explicit dependency wiring, undo, dictionary validation and pooling |
 | [WebGL games portal](https://github.com/agolho/webgl-games-portal) | Next.js + Solana wallet sign-in gating six Unity WebGL games, with a Firebase leaderboard (site retired, source public) |
