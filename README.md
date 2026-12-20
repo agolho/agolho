@@ -1,36 +1,38 @@
 # Hi, I'm Yusuf 👋
 
-Game and software developer working with Unity (C#), WebGL, and compliance/audit systems for video slots. Experienced in rapid prototyping, live-ops, and AI-first engineering workflows. Open to Unity and C# roles.
+**Senior Unity / C# developer.** I build deterministic, testable game systems and ship them at volume.
 
-[Portfolio](https://agolho.github.io) · [LinkedIn](https://www.linkedin.com/in/yusufbektas/) · [Email](mailto:agolho@gmail.com)
+Right now I own game recall and audit at Dreidel Interactive: the system that replays any past round of a regulated real-money slot exactly as it was played, for operators and regulators. Before that I shipped hyper- and hybrid-casual mobile games at On Off Games.
+
+[Portfolio](https://agolho.github.io) · [Play Recall Lab](https://agolho.github.io/#recall-lab) · [Showreel](https://agolho.github.io/showreel) · [LinkedIn](https://www.linkedin.com/in/yusufbektas/) · [Email](mailto:agolho@gmail.com)
 
 ---
 
-### What I do
+### Highlights
 
-- **Gameplay and systems in Unity / C#**: state machines, pooling, save systems, UI, performance on low-end phones
-- **Shipping to stores**: Android and iOS builds, native bridges, Google Play Console and App Store Connect
-- **Live-ops plumbing**: ad mediation (AppLovin MAX), analytics and attribution (GameAnalytics, AppsFlyer)
-- **Web on the side**: Next.js, React, TypeScript, Node.js, Firebase, including Unity WebGL games embedded in web apps
+- **25+ regulated slot titles** at Dreidel, every one tested by BMM Labs, many licensed and played in US casinos. I designed and built the game recall from scratch and am its sole owner: an animated, event-exact replay layer on top of the live game that reuses the game's own prefabs.
+- **Recall Lab**, an original slot I built in the open to show that idea without employer code: every round is stored as a record and replayed from it, with a hash-chained ledger, a Verify / Tamper demo, 100,000 replays with 0 mismatches and 96.17% RTP over 100M simulated rounds. [Play it in the browser](https://agolho.github.io/#recall-lab).
+- **100+ mobile prototypes, 10 soft launches and 3 global launches** at On Off Games, with ad mediation, analytics, attribution and native bridges. Six of those games are cut into a [one-minute playable showreel](https://agolho.github.io/showreel).
+- **Speaker** at HIT Games Conference, Istanbul (2023): [Make your games stand out: the magic of AI in game development](https://www.youtube.com/watch?v=a7IjUQX7YJY).
 
 ### Featured code
 
 | Project | What it shows |
 | --- | --- |
-| [NFT-Gated WebGL Game Portal](https://github.com/agolho/wallet-demo) | Next.js site that checks a Solana wallet for an NFT and unlocks Unity WebGL games with a leaderboard |
-| [Connect the Dats](https://github.com/agolho/Connect-The-Dats) | Mobile merge puzzle in Unity: drag-to-connect input, gravity and refill, move detection, save/load |
-| [Word Tiles](https://github.com/agolho/WordGame-GG) | Unity word puzzle with explicit dependency wiring, undo, dictionary validation and pooling |
-| [Connect Four 3D](https://github.com/agolho/ConnectFour) | Compact Unity case: 3D board, win detection, pooling |
-| [Nexus Legacy Advisor](https://github.com/agolho/NexusLegacyFirefoxExtension) | Browser extension that simulates a game economy to recommend the best next move |
-| [Portfolio site](https://github.com/agolho/agolho.github.io) | Casino-themed portfolio with a playable slot machine (Next.js, three.js) |
+| [Portfolio site](https://github.com/agolho/agolho.github.io) | Next.js site hosting Unity WebGL builds: the Recall Lab demo and a multi-game showreel split under GitHub's file limits |
+| [Word Tiles](https://github.com/agolho/word-tiles-unity) | Unity word puzzle with explicit dependency wiring, undo, dictionary validation and pooling |
+| [WebGL games portal](https://github.com/agolho/webgl-games-portal) | Next.js + Solana wallet sign-in gating six Unity WebGL games, with a Firebase leaderboard (site retired, source public) |
+| [Connect Four 3D](https://github.com/agolho/connect-four-3d) | Compact Unity case: 3D board, win detection, pooling |
+| [ClaudeBeacon](https://github.com/agolho/ClaudeBeacon) | Small tool that makes sure you notice when Claude Code is waiting on your permission |
+| [Nexus Legacy helper](https://github.com/agolho/NexusLegacyFirefoxExtension) | Browser extension that simulates a colony economy to suggest the best next build |
 
-Most of my professional work is under NDA, so the shipped titles live on my [portfolio](https://agolho.github.io) rather than here.
+Most of my professional work is under NDA, so the shipped titles are described on my [portfolio](https://agolho.github.io) rather than linked here.
 
 ### Experience
 
-- **Frontend Developer (Game Systems)**, Dreidel Interactive: video slot games, frontend game systems, third-party SDKs
-- **Game Developer**, ON OFF GAMES: hyper-casual, hybrid-casual, idle arcade and puzzle games for iOS and Android
-- **Solo Game Developer**: designed, built and published hyper-casual titles with Unity
+- **Frontend Developer (Game Systems)**, Dreidel Interactive, May 2024 – now: video slots for casino cabinets; game recall and audit; pre-lab testing and validation tools
+- **Game Developer**, On Off Games, Apr 2022 – May 2024: hyper- and hybrid-casual, idle and puzzle games for iOS and Android
+- **Before 2022**: indie Unity games on Google Play and the App Store (first release 2016), and websites for local businesses
 
 ### Toolbox
 
