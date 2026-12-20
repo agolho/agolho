@@ -17,9 +17,9 @@ Right now I own game recall and audit at Dreidel Interactive: the system that re
 
 ### Highlights
 
-- **25+ regulated slot titles** at Dreidel, every one tested by BMM Labs, many licensed and played in US casinos. I designed and built the game recall from scratch and am its sole owner: an animated, event-exact replay layer on top of the live game that reuses the game's own prefabs.
+- **25+ regulated slot titles** at Dreidel, every one lab-certified (BMM Labs or Mexican floor testing), many licensed and played in US casinos. I designed and built the game recall from scratch and am its sole owner: an animated, event-exact replay layer on top of the live game that reuses the game's own prefabs. It replaced static info screens, and my engine upgrade and audit refactor made the build-to-certification process more than 50% more efficient.
 - **Recall Lab**, an original slot I built in the open to show that idea without employer code: every round is stored as a record and replayed from it, with a hash-chained ledger, a Verify / Tamper demo, 100,000 replays with 0 mismatches and 96.17% RTP over 100M simulated rounds. [Play it in the browser](https://agolho.github.io/#recall-lab) or [read the code](https://github.com/agolho/recall-lab).
-- **100+ mobile prototypes, 10 soft launches and 3 global launches** at On Off Games, with ad mediation, analytics, attribution and native bridges. Six of those games are cut into a [one-minute playable showreel](https://agolho.github.io/showreel).
+- **100+ mobile prototypes, 10 soft launches and 3 global launches** at On Off Games, with ad mediation, analytics, attribution and native bridges. I led a small team of developers on one game as it grew into a hybrid-casual title. Six of those games are cut into a [one-minute playable showreel](https://agolho.github.io/showreel).
 - **Speaker** at HIT Games Conference, Istanbul (2023): [Make your games stand out: the magic of AI in game development](https://www.youtube.com/watch?v=a7IjUQX7YJY).
 
 ### Featured code
@@ -41,7 +41,8 @@ Most of my professional work is under NDA, so the shipped titles are described o
 
 - **Frontend Developer (Game Systems)**, Dreidel Interactive, May 2024 – now: video slots for casino cabinets; game recall and audit; pre-lab testing and validation tools
 - **Game Developer**, On Off Games, Apr 2022 – May 2024: hyper- and hybrid-casual, idle and puzzle games for iOS and Android
-- **Before 2022**: indie Unity games on Google Play and the App Store (first release 2016), and websites for local businesses
+- **English Teacher (ESL)**, Ministry of National Education, Türkiye, 2019 – 2022
+- **Freelance developer**, 2014 – 2018, alongside university: websites and tools for local businesses, first Google Play game in 2016
 
 ### Toolbox
 
