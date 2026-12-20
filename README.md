@@ -11,7 +11,7 @@ Right now I own game recall and audit at Dreidel Interactive: the system that re
 ### Highlights
 
 - **25+ regulated slot titles** at Dreidel, every one tested by BMM Labs, many licensed and played in US casinos. I designed and built the game recall from scratch and am its sole owner: an animated, event-exact replay layer on top of the live game that reuses the game's own prefabs.
-- **Recall Lab**, an original slot I built in the open to show that idea without employer code: every round is stored as a record and replayed from it, with a hash-chained ledger, a Verify / Tamper demo, 100,000 replays with 0 mismatches and 96.17% RTP over 100M simulated rounds. [Play it in the browser](https://agolho.github.io/#recall-lab).
+- **Recall Lab**, an original slot I built in the open to show that idea without employer code: every round is stored as a record and replayed from it, with a hash-chained ledger, a Verify / Tamper demo, 100,000 replays with 0 mismatches and 96.17% RTP over 100M simulated rounds. [Play it in the browser](https://agolho.github.io/#recall-lab) or [read the code](https://github.com/agolho/recall-lab).
 - **100+ mobile prototypes, 10 soft launches and 3 global launches** at On Off Games, with ad mediation, analytics, attribution and native bridges. Six of those games are cut into a [one-minute playable showreel](https://agolho.github.io/showreel).
 - **Speaker** at HIT Games Conference, Istanbul (2023): [Make your games stand out: the magic of AI in game development](https://www.youtube.com/watch?v=a7IjUQX7YJY).
 
@@ -19,6 +19,7 @@ Right now I own game recall and audit at Dreidel Interactive: the system that re
 
 | Project | What it shows |
 | --- | --- |
+| [Recall Lab](https://github.com/agolho/recall-lab) | Original Unity slot with an event-exact recall layer: seeded engine, hash-chained ledger, Verify / Tamper demo, 11 tests. [Play it](https://agolho.github.io/#recall-lab) |
 | [Portfolio site](https://github.com/agolho/agolho.github.io) | Next.js site hosting Unity WebGL builds: the Recall Lab demo and a multi-game showreel split under GitHub's file limits |
 | [Word Tiles](https://github.com/agolho/word-tiles-unity) | Unity word puzzle with explicit dependency wiring, undo, dictionary validation and pooling |
 | [WebGL games portal](https://github.com/agolho/webgl-games-portal) | Next.js + Solana wallet sign-in gating six Unity WebGL games, with a Firebase leaderboard (site retired, source public) |
