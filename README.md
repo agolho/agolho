@@ -9,7 +9,6 @@ Right now I own game recall and audit at Dreidel Interactive: the system that re
 <table>
 <tr>
 <td align="center"><a href="https://agolho.github.io/#recall-lab"><img src="assets/recall-lab.gif" height="300" alt="Recall Lab: a live round, its exact replay, Verify passing, then a tampered record failing"></a><br><sub><b>Recall Lab</b>: play, replay, verify, tamper · <a href="https://agolho.github.io/#recall-lab">play it</a> · <a href="https://github.com/agolho/recall-lab">code</a></sub></td>
-<td align="center"><a href="https://agolho.github.io/showreel"><img src="assets/showreel.gif" height="300" alt="Showreel: six mobile games from 2022 to 2024 in live gameplay"></a><br><sub><b>Showreel 2022–2024</b> · <a href="https://agolho.github.io/showreel">play it</a> · <a href="https://github.com/agolho/hypercasual-showreel">code</a></sub></td>
 </tr>
 </table>
 
