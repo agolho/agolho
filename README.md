@@ -32,7 +32,6 @@ Right now I own game recall and audit at Dreidel Interactive: the system that re
 | [WebGL games portal](https://github.com/agolho/webgl-games-portal) | Next.js + Solana wallet sign-in gating six Unity WebGL games, with a Firebase leaderboard (site retired, source public) |
 | [Connect Four 3D](https://github.com/agolho/connect-four-3d) | Compact Unity case: 3D board, win detection, pooling |
 | [ClaudeBeacon](https://github.com/agolho/ClaudeBeacon) | Small tool that makes sure you notice when Claude Code is waiting on your permission |
-| [Nexus Legacy helper](https://github.com/agolho/NexusLegacyFirefoxExtension) | Browser extension that simulates a colony economy to suggest the best next build |
 
 Most of my professional work is under NDA, so the shipped titles are described on my [portfolio](https://agolho.github.io) rather than linked here.
 
